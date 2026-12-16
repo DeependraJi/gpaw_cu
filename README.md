@@ -1,1 +1,7 @@
-# gpaw_cu: bulk Cu DFT with GPAW (PBE, PW 400 eV, 8x8x8 k-points). Result: a0 = 3.640 Å, B = 137 GPa
+# gpaw_cu: bulk Cu DFT with GPAW
+
+Settings: PBE, plane-wave cutoff 600 eV, 8x8x8 k-points (both converged).
+
+Result: a0 = 3.642 Å, B = 138 GPa (experiment: ~3.61 Å, ~140 GPa).
+
+Scripts: cu_bulk.py, cu_eos.py, cu_conv_cutoff.py, cu_conv_kpts.py
