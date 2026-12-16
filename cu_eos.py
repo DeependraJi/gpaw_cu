@@ -7,7 +7,7 @@ from gpaw import GPAW, PW
 volumes, energies = [], []
 for a in np.linspace(3.55, 3.75, 9):
     cu = bulk('Cu', 'fcc', a=a)
-    cu.calc = GPAW(mode=PW(400), xc='PBE', kpts=(8, 8, 8), txt=None)
+    cu.calc = GPAW(mode=PW(600), xc='PBE', kpts=(8, 8, 8), txt=None)
     volumes.append(cu.get_volume())
     energies.append(cu.get_potential_energy())
 
