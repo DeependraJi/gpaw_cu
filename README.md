@@ -21,3 +21,6 @@ Note: a coarse 6x6x6 grid gave C44 = 52 GPa, showing that elastic constants of m
 - cu_conv_cutoff.py, cu_conv_kpts.py: convergence tests
 - cu_elastic.py, cu_cprime.py: elastic constants
 - build_crystal.py: building crystals with ASE
+- cu_relax.py:relaxation example
+- cu_md.py, cu_nvt.py:MD with EMT
+- cu_vac_gpaw.py: vacancy energy 1.056 eV (32 atoms, not converged)
